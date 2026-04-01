@@ -1,0 +1,79 @@
+# Dataset Files
+*.csv
+*.xlsx
+demand_forecast*.csv
+inv_update_120_closing.csv
+
+# Model Files
+*.pkl
+demand_model.pkl
+model_metadata.pkl
+
+# System Documentation
+SYSTEM_SUMMARY.md
+
+# Database Files
+db.sqlite3
+*.sqlite3
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv
+
+# Django
+*.log
+local_settings.py
+/staticfiles/
+/media/
+
+# Node/Frontend
+frontend/node_modules/
+frontend/.env
+frontend/.env.local
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+# Miscellaneous
+.env
+.env.local
+.env.*.local
