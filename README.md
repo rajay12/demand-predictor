@@ -2,16 +2,16 @@
 
 A full-stack machine learning application that predicts product demand using advanced feature engineering and LightGBM gradient boosting. Built with Django backend and React frontend.
 
-## 🎯 Quick Overview
+## Quick Overview
 
 **LIKWID** is an intelligent demand forecasting system that:
-- 📊 Predicts demand for **48 products (SKUs)** based on 15 months of historical data
-- 🤖 Uses **LightGBM with Linear Trees** for accurate trend extrapolation
-- 📈 Achieves **77% improvement** over baseline (MAE: 65.16 vs 282.87)
-- 🌐 Provides a web-based interface for easy predictions
-- 🔧 Offers advanced feature engineering with 15 engineered features
+- Predicts demand for **48 products (SKUs)** based on 15 months of historical data
+- Uses **LightGBM with Linear Trees** for accurate trend extrapolation
+- Achieves **77% improvement** over baseline (MAE: 65.16 vs 282.87)
+- Provides a web-based interface for easy predictions
+- Offers advanced feature engineering with 15 engineered features
 
-## ✨ Key Features
+## Key Features
 
 - **Advanced ML Model**: LightGBM Regressor with linear trees for better extrapolation
 - **15 Engineered Features**: Cyclical encoding, kinetic features, volatility, EWMA, expanding windows
@@ -20,7 +20,7 @@ A full-stack machine learning application that predicts product demand using adv
 - **RESTful API**: Complete API with endpoints for predictions, product history, and health checks
 - **Responsive UI**: Clean, minimalist interface with organized feature display
 
-## 📊 Performance Metrics
+## Performance Metrics
 
 | Metric | Value |
 |--------|-------|
@@ -31,7 +31,7 @@ A full-stack machine learning application that predicts product demand using adv
 | **Training Data** | 384 rows (13 months × 48 products) |
 | **Test Data** | 96 rows (2 months × 48 products) |
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - Python 3.9+
@@ -65,7 +65,7 @@ npm run dev
 
 Frontend will be available at: **http://localhost:5173**
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 LIKWID/
@@ -89,7 +89,7 @@ LIKWID/
 └── README.md                  # This file
 ```
 
-## 🔌 API Endpoints
+## API Endpoints
 
 ### Prediction
 - **POST** `/api/predict/` - Generate demand prediction
@@ -109,9 +109,8 @@ LIKWID/
 - **GET** `/api/health/` - Model status and metadata
   - Returns: `{status, model_loaded, total_products, features}`
 
-**📖 [See full API documentation in SYSTEM_SUMMARY.md](SYSTEM_SUMMARY.md#13-api-response-examples)**
 
-## 🧠 Machine Learning Model
+## Machine Learning Model
 
 ### Features (15 Total)
 
@@ -130,13 +129,13 @@ LIKWID/
 ### Why LightGBM with Linear Trees?
 
 Standard tree-based models struggle with extrapolation (predicting outside training range). **Linear Trees** perform local linear regression in leaf nodes, enabling:
-- ✅ Better trend extrapolation
-- ✅ 77% improvement over baseline
-- ✅ 67.7% improvement over basic LightGBM
+- Better trend extrapolation
+- 77% improvement over baseline
+- 67.7% improvement over basic LightGBM
 
 **[Full model details →](SYSTEM_SUMMARY.md#62-model-details)**
 
-## 📖 Documentation
+## Documentation
 
 - **[SYSTEM_SUMMARY.md](SYSTEM_SUMMARY.md)** - Complete technical documentation
   - Architecture diagrams
@@ -145,7 +144,7 @@ Standard tree-based models struggle with extrapolation (predicting outside train
   - Deployment checklist
   - Performance metrics
 
-## 🎨 Frontend Features
+## Frontend Features
 
 ### User Workflow
 
@@ -165,7 +164,7 @@ Standard tree-based models struggle with extrapolation (predicting outside train
 - **Responsive**: Single column on mobile, two columns on desktop
 - **Clean**: Organized feature display with helpful labels
 
-## 🔧 Technology Stack
+## Technology Stack
 
 ### Backend
 - **Framework**: Django 6.0.3
@@ -183,7 +182,7 @@ Standard tree-based models struggle with extrapolation (predicting outside train
 - **Serialization**: Pickle
 - **Data Source**: Excel (.xlsx)
 
-## 📊 Data Pipeline
+## Data Pipeline
 
 ```
 Excel File (48 SKUs × 15 months)
@@ -201,7 +200,7 @@ Serialize Models (pickle)
 Deploy in Django API
 ```
 
-## 🌐 Running the System
+## Running the System
 
 ### Terminal 1: Backend
 ```bash
@@ -221,30 +220,6 @@ npm run dev
 Open browser to: **http://localhost:5173**
 
 The frontend automatically proxies `/api/` requests to the Django backend.
-
-## ✅ Status
-
-**Production Ready** ✅
-
-All components are fully functional:
-- ✅ Backend API with all endpoints
-- ✅ ML Model loaded and serving predictions
-- ✅ Frontend UI responsive and feature-complete
-- ✅ 15 engineered features implemented
-- ✅ Dynamic month-based lag loading
-- ✅ Advanced metrics computation
-
-## 🔮 Future Enhancements
-
-- [ ] Production deployment (Gunicorn + Nginx)
-- [ ] Database integration (replace pickle files)
-- [ ] Batch API for multiple SKU predictions
-- [ ] CSV export of forecasts
-- [ ] Confidence intervals and prediction bounds
-- [ ] Automated model retraining pipeline
-- [ ] Advanced analytics dashboard
-- [ ] Mobile app version (React Native)
-- [ ] Integration with ERP/inventory systems
 
 ## 📝 System Architecture
 
@@ -274,21 +249,3 @@ All components are fully functional:
 │  └─ Model Metadata                                  │
 └─────────────────────────────────────────────────────┘
 ```
-
-## 🤝 Contributing
-
-For detailed technical information, refer to [SYSTEM_SUMMARY.md](SYSTEM_SUMMARY.md).
-
-## 📮 Support
-
-For questions or issues:
-1. Check [SYSTEM_SUMMARY.md](SYSTEM_SUMMARY.md) for comprehensive documentation
-2. Review API response examples in the documentation
-3. Verify backend and frontend are running on correct ports
-
----
-
-**Last Updated**: April 1, 2026  
-**System Status**: ✅ Production Ready  
-**Model Performance**: 77% improvement over baseline  
-**Forecast Accuracy**: MAE = 65.16 (vs baseline 282.87)
